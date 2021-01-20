@@ -2,9 +2,9 @@ This documentation is for using the compiled Alice application.  You will find t
 
 [Alice 2 System Requirements](https://github.com/TheAliceProject/alice2/wiki/Alice-2-System-Requirements)
 
-[Downloading, Installing and Running Alice]() 
+[Downloading, Installing and Running Alice](https://github.com/TheAliceProject/alice2/wiki/Downloading,-Installing,-and-Running-Alice) 
 
-[Running Alice in Different Languages]()
+[Running Alice in Different Languages](https://github.com/TheAliceProject/alice2/wiki/Running-Alice-in-Different-Languages)
 
 [Troubleshooting Known Issues]()
 

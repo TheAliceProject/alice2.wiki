@@ -6,4 +6,4 @@
   * [Troubleshooting Known Issues](https://github.com/TheAliceProject/alice2/wiki/Troubleshooting-Known-Issues)
   * [Frequently Asked Questions]()
 * Developing and Building Alice 2
-  * [Alice 2 ReadME](https://github.com/TheAliceProject/alice2/blob/master/README.md)
+  * [Alice 2 README](https://github.com/TheAliceProject/alice2/blob/master/README.md)

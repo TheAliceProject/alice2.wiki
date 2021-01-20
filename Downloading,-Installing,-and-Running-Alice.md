@@ -7,7 +7,7 @@ Alice 2.x does not require "installation" in the same way that many other softwa
  
 However, one should have Administrator permissions when Alice is executed for the first time to allow the software to create all the required files/folders and preferences before the permission is set on the Alice folder.
  
-**Windows**
+### Windows
  
 To install, we followed (and recommend) these steps:
  
@@ -19,7 +19,7 @@ To install, we followed (and recommend) these steps:
 
 By way of explanation: Vista, Windows 7, Windows 8 and Windows 10 all have a strong malware protection scheme that resists installing non-standard software directly on the hard drive. The best way I have found to work within this protection scheme is to unzip the Alice download on the desktop and then move it to the hard drive.
 
-**Mac**
+### Mac
 
 1. Double-click the disk image (.dmg) to mount the Alice volume. 
 1. Open the Alice volume (it should open automatically) and drag the Alice app to the displayed application folder. If the file gets copied successfully, you can drag the Alice volume to the trash.
@@ -36,21 +36,21 @@ Close the preferences window.
  
 You should now see your hard drive, and the Alice .dmg icon (Looks like an external drive). If not, attempt to open the Alice download again.
  
-**Linux**
+### Linux
  
 Be sure to install Java on your machine before trying to install Alice for Linux.
 Go to java.com/en/download/linux_manual.jsp?locale=en and download the appropriate Java version. 
 For help on downloading and installing Java on your machine, click the “Instruction” link.
 
-Click on Download Alice 2.x for Linux for the appropriate gallery version of Alice 2.x.
-After the download is complete, unzip the downloaded file.
-Place the complete uncompressed directory in the desired location on your machine.
-Open the Alice 2.x directory
-Find the Required directory in the Alice 2.x directory and open it
-Double-click the run-alice file in the Required directory (you may wish to create a short-cut for this file to place on your desktop).
+1. Click on Download Alice 2.x for Linux for the appropriate gallery version of Alice 2.x.
+1. After the download is complete, unzip the downloaded file.
+1. Place the complete uncompressed directory in the desired location on your machine.
+1. Open the Alice 2.x directory
+1. Find the Required directory in the Alice 2.x directory and open it
+1. Double-click the run-alice file in the Required directory (you may wish to create a short-cut for this file to place on your desktop).
 If Alice does not start, you may need to reset the classpath for the Java location on your machine. 
  
-Using Alice on a networked machine:
+### Using Alice on a networked machine
  
 Alice 2.x compatibility problems with networked machines are almost always related to the Alice 2 preferences file location being hard-coded as:
  
@@ -61,7 +61,8 @@ In cases where the user's home directory was not on the C drive or in a differen
 We have modified Alice 2.x to allow the user to enter in the path to a writable directory on any drive, networked or local. This can be done by
  
 Locate and delete the .alice2 folder, located in the user's home directory (if it exists) from the current location on the machine because Alice will search in this directory first before redirecting items to the network location. Deleting this directory is not a problem as Alice will always recreate it the next time Alice starts.
- Edit the following file in a text editor:
+
+Edit the following file in a text editor:
  
 Alice 2.x\Required\etc\config.txt
  
@@ -69,7 +70,7 @@ In the config.txt file, you should see something that looks like this:
  
 0,78,152
 
-(Note: The numbers (0,78,152), set the background color in Alice. Contact us if you are interested in changing the background for better view or display when using a projector. )
+(Note: The numbers (0,78,152), set the background color in Alice. Contact us if you are interested in changing the background for better view or display when using a projector.)
  
 Add a new line at the bottom and enter in the *full* path to where you would like the preferences stored. This will need to be a writable directory. Do not use quotes. For example, to change the location to the desktop on drive E, do the following:
  

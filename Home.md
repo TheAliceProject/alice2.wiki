@@ -6,7 +6,7 @@ The Alice Project is a free open source project making freely available the appl
 
 # Alice 2 End User License Agreement
 
-You can find the EULA here.
+You can find the EULA [here](https://github.com/TheAliceProject/alice2/blob/master/License.txt).
 
 It applies to both the use of the application and the source code.
 

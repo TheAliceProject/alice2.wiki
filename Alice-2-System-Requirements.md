@@ -20,8 +20,6 @@ See also the note below on updating video drivers.
 
 Mac OS X 10.6 and later
 
-Intel processor
-
 # Linux
 
 Ubuntu, Red Hat
@@ -32,4 +30,4 @@ Please have opengl drivers and a Java Runtime Environment.
 
 # Video Requirements
 
-A frequent cause of problems encountered when attempting to run Alice are out-of-date video drivers. This is recognizable when a red-screen occurs in the scene view or the run-time window when the Run button is clicked.
+A frequent cause of problems encountered when attempting to run Alice are out-of-date video drivers. This is recognizable when a red-screen occurs in the scene view or the run-time window when the Run button is clicked.  It may also represent as striations on the render screen.  We recommend updating your graphics card drivers as a possible solution.

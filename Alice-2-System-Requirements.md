@@ -9,6 +9,12 @@ Sound card
 
 Two- or three-button mouse. The touchpad on a laptop may be used. Please note, however, that arranging 3D objects in a virtual world is easier with a mouse than with a touchpad.
 
+## Alice on Chromebooks, Tablets, and Smartphones
+
+Unfortunately Alice will not run on these devices and is not available in the different app stores as it is strictly a desktop application at this time. We are actively working on this but it is a major development and we have no time frame for when we will be releasing this.  
+
+We have had reports of people installing Linux on a Chromebook and then being able to run Alice (http://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343).  If you want to go down this path, there are linux versions of both Alice 2 and Alice 3, but this is an implementation we have not yet tested ourselves.
+
 # Windows
 
 Windows (Windows XP, Vista 32-bit, Vista 64-bit, Windows 7 32-bit, Windows 7 64-bit, Windows 8 32-bit, Windows 8 64-bit (thanks pcwiz84 for Win8 info), Windows 10)

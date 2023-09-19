@@ -1,3 +1,11 @@
+### Changing preferences including Language Selection doesn't work on Alice 2.6 Windows
+
+User may not have write permissions on the Program Files directory if it is a computer managed by a school or company.
+Either install or drag Alice 2.6 to a different directory (eg. Desktop?) instead of program files.
+OR delete the file named first_run.txt in the ETC directory. THEN change preferences again.
+
+
+
 ### Installation generates "the required file "Alice Style.py" in ".... Alice 2.5 \ Required \ resources \ English" could not be found." error message
  
 This bug is generated from how the OS displays the default or English language, and if the language preference setting for your machine is not English.

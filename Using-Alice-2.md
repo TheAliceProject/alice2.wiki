@@ -6,6 +6,6 @@ This documentation is for using the compiled Alice application.  You will find t
 
 [Running Alice in Different Languages](https://github.com/TheAliceProject/alice2/wiki/Running-Alice-in-Different-Languages)
 
-[Troubleshooting Known Issues]()
+[Troubleshooting Known Issues](https://github.com/TheAliceProject/alice2/wiki/Troubleshooting-Known-Issues)
 
 [Frequently Asked Questions]()

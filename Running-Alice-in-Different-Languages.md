@@ -5,3 +5,7 @@ Alice 2 has included translations of the interface for Arabic, German, Portugues
 1. Select Preferences.
 1. In the popup window, click the display language box and select the language from the pull-down menu
 1. A popup window asks you to Restart Alice. Click Restart button. Alice will automatically restart and the display will be in the selected language.
+
+If Language Selection doesn't work on Alice 2.6 on a Windows machine:
+
+User may not have permissions to make any changes to the Program Files directory if it is a computer managed by a school or company. Try to install or drag Alice 2.6 to a different directory (eg. Desktop) instead of Program Files. OR delete the file named first_run.txt in the ETC directory. THEN try to change the language preference again.

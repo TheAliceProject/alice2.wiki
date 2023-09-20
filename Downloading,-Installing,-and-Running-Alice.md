@@ -36,7 +36,9 @@ Close the preferences window.
  
 You should now see your hard drive, and the Alice .dmg icon (Looks like an external drive). If not, attempt to open the Alice download again.
 
-Apple Silicon Mac (M1, M2) users have reported an issue where Alice 2 may fail to launch after install. The solution is to install another intel-based app (eg. Alice 3) as this install will prompt the user to install Rosetta 2 which is necessary to run older apps. You may also type the following in Terminal to install Rosetta 2:</p> 
+Apple Silicon Mac (M1, M2) users have reported an issue where Alice 2 may fail to launch after install. The solution is to install another intel-based app (eg. Alice 3) as this install will prompt the user to install Rosetta 2 which is necessary to run older apps. You may also type the following in Terminal to install Rosetta 2: 
+
+`/usr/sbin/softwareupdate --install-rosetta (root permission not required)`
 
  
 ### Linux
